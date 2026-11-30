@@ -1,0 +1,1 @@
+Deploy on an HTTPS Python host. Start: gunicorn app:app. Set environment variables OPENAI_API_KEY, GUIDE_ACCESS_TOKEN (random 32+ characters), ALLOWED_ORIGIN=https://elnurvilyas-design.github.io. Optional OPENAI_MODEL. Add rate limiting and provider budget limits before public use. Test data only. Never commit secrets.
